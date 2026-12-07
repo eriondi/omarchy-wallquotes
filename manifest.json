@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.eriondi.wallquotes",
+  "name": "WallQuotes",
+  "version": "1.0.0",
+  "author": "Erion Ntinta",
+  "license": "MIT",
+  "description": "Interactive wallpaper quote overlay with live Omarchy theme sync, Classic Cinema & Star Wars presets, borderless/glass/accent-bar styles, and smooth animations.",
+  "homepage": "https://github.com/eriondi/omarchy-wallquotes",
+  "repository": "https://github.com/eriondi/omarchy-wallquotes",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}

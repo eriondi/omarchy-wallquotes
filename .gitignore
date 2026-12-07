@@ -1,0 +1,15 @@
+# OS & editor artifacts
+.DS_Store
+*.swp
+*.swo
+*.bak
+*~
+
+# Keep AI/IDE agent instruction files out of marketplace commits
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.gemini/
+.antigravity/
+.cursor/
+.vscode/
