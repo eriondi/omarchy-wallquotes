@@ -2,6 +2,8 @@
 
 An interactive wallpaper quote overlay plugin for **Omarchy 4.5+ (Quattro)** built with Quickshell.
 
+![WallQuotes Preview](preview.png)
+
 ## Features
 - Renders directly on the wallpaper layer (`WlrLayer.Bottom`) with full click-through outside the quote area
 - **Four Container Styles**: pure borderless floating text (`None`), translucent `Glass` card (with independent border toggle, opacity, and corner radius), vertical `Accent Bar` (left or right), or outline `Frame`
